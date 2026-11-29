@@ -126,6 +126,7 @@ pane_hook_active() {
 clear_pane_hooked() {
   local pane_id="$1"
   rm -f "$(hook_marker_file "$pane_id")" 2>/dev/null || true
+  clear_interactive_wait "$pane_id"
 }
 
 interactive_wait_file() {

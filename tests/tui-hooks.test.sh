@@ -8,6 +8,8 @@ export HERDR_BIN_PATH="$WORK/herdr"
 export HERDR_PANE_ID="wT:p1"
 export HERDR_ROVO_STATE_DIR="$WORK/state"
 export HOOK_LOG="$WORK/calls"
+export ROVO_SESSIONS_DIR="$WORK/sessions"
+mkdir -p "$ROVO_SESSIONS_DIR/session-1"
 unset HERDR_ROVO_TRANSPORT
 cat > "$HERDR_BIN_PATH" <<'STUB'
 #!/usr/bin/env bash
