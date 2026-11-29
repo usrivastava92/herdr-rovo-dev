@@ -8,7 +8,7 @@ Requirements:
 
 - [Herdr](https://herdr.dev) >= 0.7.0
 - macOS or Linux (Windows via WSL/Git Bash)
-- `bash`, `jq`, `grep`, `sed` on `PATH`
+- `bash`, `jq`, `grep`, `sed`, `python3` on `PATH`
 
 Link the plugin from your working copy so edits take effect immediately:
 
